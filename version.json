@@ -1,5 +1,9 @@
 {
-  "version": "1.4.41",
-  "url": "https://github.com/intermap74/my_wavve_tv_release/releases/download/v1.4.41/app-release.apk",
-  "log": "📢 v1.4.41 — 채널 바꾸기가 빨라졌어요\n\n· 리모컨 ▲▼ 를 누르면 채널 이름이 바로 바뀝니다\n· 여러 번 빨리 누르면 마지막 채널만 불러와 더 빠릅니다\n· 리모컨 CH+ / CH− 버튼으로도 채널이 바뀝니다\n\n업데이트 후 그대로 쓰시면 됩니다 🙏"
+  "version": "1.4.42",
+  "url": "https://github.com/intermap74/my_wavve_tv_release/releases/download/v1.4.42/app-release.apk",
+  "urls": {
+    "arm64-v8a": "https://github.com/intermap74/my_wavve_tv_release/releases/download/v1.4.42/app-arm64-v8a.apk",
+    "armeabi-v7a": "https://github.com/intermap74/my_wavve_tv_release/releases/download/v1.4.42/app-armeabi-v7a.apk"
+  },
+  "log": "📢 v1.4.42 — 가벼워지고 더 친절해졌어요\n\n· 앱 용량이 줄었습니다 (기기에 맞는 파일만 받습니다)\n· 시니어 모드: 메뉴에서 뒤로 → 다시 시니어 화면으로\n· 웨이브가 재생을 거절하면 그 이유를 화면에 알려 드립니다\n· 문제 신고(덤프)에 개인 로그인 정보가 실리지 않게 고쳤습니다\n\n업데이트 후 그대로 쓰시면 됩니다 🙏"
 }
