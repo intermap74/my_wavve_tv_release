@@ -1,9 +1,9 @@
 {
-  "version": "1.4.42",
-  "url": "https://github.com/intermap74/my_wavve_tv_release/releases/download/v1.4.42/app-release.apk",
+  "version": "1.4.43",
+  "url": "https://github.com/intermap74/my_wavve_tv_release/releases/download/v1.4.43/app-release.apk",
   "urls": {
-    "arm64-v8a": "https://github.com/intermap74/my_wavve_tv_release/releases/download/v1.4.42/app-arm64-v8a.apk",
-    "armeabi-v7a": "https://github.com/intermap74/my_wavve_tv_release/releases/download/v1.4.42/app-armeabi-v7a.apk"
+    "arm64-v8a": "https://github.com/intermap74/my_wavve_tv_release/releases/download/v1.4.43/app-arm64-v8a.apk",
+    "armeabi-v7a": "https://github.com/intermap74/my_wavve_tv_release/releases/download/v1.4.43/app-armeabi-v7a.apk"
   },
-  "log": "📢 v1.4.42 — 가벼워지고 더 친절해졌어요\n\n· 앱 용량이 줄었습니다 (기기에 맞는 파일만 받습니다)\n· 시니어 모드: 메뉴에서 뒤로 → 다시 시니어 화면으로\n· 웨이브가 재생을 거절하면 그 이유를 화면에 알려 드립니다\n· 문제 신고(덤프)에 개인 로그인 정보가 실리지 않게 고쳤습니다\n\n업데이트 후 그대로 쓰시면 됩니다 🙏"
+  "log": "📢 v1.4.43 — 편성표가 생겼어요\n\n· 채널 목록에 「지금 방송」과 「다음 방송」이 나옵니다\n· 채널 목록에서 → 를 누르면 그 채널의 오늘 편성표\n· 채널을 바꾸면 화면 위쪽에 지금·다음 방송이 뜹니다\n· 채널 목록을 연 채 뒤로를 누르면 방송까지 꺼지던 문제를 고쳤습니다\n\n업데이트 후 그대로 쓰시면 됩니다 🙏"
 }
