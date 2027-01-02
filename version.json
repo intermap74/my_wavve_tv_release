@@ -1,10 +1,10 @@
 {
-  "version": "1.5.0",
-  "url": "https://github.com/intermap74/my_wavve_tv_release/releases/download/v1.5.0/app-release.apk",
+  "version": "1.5.1",
+  "url": "https://github.com/intermap74/my_wavve_tv_release/releases/download/v1.5.1/app-release.apk",
   "urls": {
-    "arm64-v8a": "https://github.com/intermap74/my_wavve_tv_release/releases/download/v1.5.0/app-arm64-v8a.apk",
-    "armeabi-v7a": "https://github.com/intermap74/my_wavve_tv_release/releases/download/v1.5.0/app-armeabi-v7a.apk",
-    "x86_64": "https://github.com/intermap74/my_wavve_tv_release/releases/download/v1.5.0/app-release.apk"
+    "arm64-v8a": "https://github.com/intermap74/my_wavve_tv_release/releases/download/v1.5.1/app-arm64-v8a.apk",
+    "armeabi-v7a": "https://github.com/intermap74/my_wavve_tv_release/releases/download/v1.5.1/app-armeabi-v7a.apk",
+    "x86_64": "https://github.com/intermap74/my_wavve_tv_release/releases/download/v1.5.1/app-release.apk"
   },
-  "log": "📺 웨이브가 멈추거나 안 나오나요?\n웨이브 로그인이 만료됐을 수 있습니다.\n\n1. [지금 업데이트]를 누르세요.\n2. 그래도 안 나오면 설정 › 시스템 관리 › 서비스 로그아웃을\n누르고 다시 로그인하세요. 화면 설정은 그대로 남습니다.\n※ 받는 중에 홈 화면으로 넘어가면\n설정 › 시스템 관리 › 업데이트 확인을 누르세요.\n\n📢 v1.5.0 — 2027 새해 업데이트\n· 꺼짐 예약: 30·60·90·120분 뒤 앱이 꺼집니다\n· 앱 메모리 정리: 설정 › 재생설정 맨 아래\n· 느린 TV에서 더 가벼워졌습니다\n· 재생이 안 될 때 까닭을 화면에서 알려 드립니다"
+  "log": "📺 웨이브가 멈추거나 안 나오나요?\n웨이브 로그인이 만료됐을 수 있습니다.\n\n1. [지금 업데이트]를 누르세요.\n2. 그래도 안 나오면 설정 › 시스템 관리 › 서비스 로그아웃을\n누르고 다시 로그인하세요. 화면 설정은 그대로 남습니다.\n※ 받는 중에 홈 화면으로 넘어가면\n설정 › 시스템 관리 › 업데이트 확인을 누르세요.\n\n📢 v1.5.1 — 고친 것\n· 목록 정렬에 따라 영화·드라마 목록이 비던 문제\n· 내 보관함에 끝난 방송 제목이 남던 문제\n\n📢 v1.5.0 — 2027 새해 업데이트\n· 꺼짐 예약 · 앱 메모리 정리 · 재생 오류 안내"
 }
