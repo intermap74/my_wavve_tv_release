@@ -10,7 +10,7 @@ Wavve+ Unofficial Client for Android TV /
 
 
 다운로드
-app-release.apk(https://github.com/intermap74/my_wavve_tv_release/releases/download/v1.0.3/app-release.apk)
+[최신 판 받기 (app-release.apk)](https://github.com/intermap74/my_wavve_tv_release/releases/latest/download/app-release.apk)
 
 개발 진행 상황
 - 현재 실시간 방송 개발 완료
